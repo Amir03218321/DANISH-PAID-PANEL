@@ -32,7 +32,7 @@ IMPROVEMENT_REPO="DANIX-IMPROVEMENTS"
 IMPROVEMENT_BRANCH="main"
 # 发布前，请设置已部署的安全 API 代理地址。
 # Paste the deployed Cloudflare Worker base URL here later (no trailing slash).
-WORKER_BASE_URL="https://YOUR-CLOUDFLARE-WORKER.workers.dev"
+WORKER_BASE_URL="https://danish-paid-panel-control.YOUR-SUBDOMAIN.workers.dev/api/control"
 ACCESS_REQUEST_API="${WORKER_BASE_URL%/}/api/request"
 ACCESS_CHECK_API="${WORKER_BASE_URL%/}/api/check"
 CONTROL_API="${WORKER_BASE_URL%/}/api/control"
